@@ -289,6 +289,24 @@ test_cases:
     7A8243D93B893B893B8
     7A82593B8AAAAAAAAAA
 - expected_values:
+    EV9_TP_RL: 35.2
+    EV9_TT_RL: 4
+  response: "7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 00 00 00 00 02 00 \n7A8 22 00
+    00 00 02 B0 36 00 \n7A8 23 04 00 00 00 00 00 02 \n7A8 24 36 FF FF FF FF 93 B8
+    \n7A8 25 FF FF AA AA AA AA AA "
+- expected_values:
+    EV9_TP_FL: 37
+    EV9_TP_FR: 36.2
+    EV9_TP_RL: 38
+    EV9_TP_RR: 37.4
+    EV9_TT_FL: 11
+    EV9_TT_FR: 13
+    EV9_TT_RL: 13
+    EV9_TT_RR: 14
+  response: "7A8 10 24 62 C0 0B FF FF FF \n7A8 21 F8 B9 3D 00 06 00 B5 \n7A8 22 3F
+    00 06 00 BE 3F 00 \n7A8 23 06 00 BB 40 00 06 00 \n7A8 24 FF 93 B8 93 B8 93 B8
+    \n7A8 25 93 B8 AA AA AA AA AA "
+- expected_values:
     EV9_TP_RR: 32.2
     EV9_TT_RR: 21
   response: |-
