@@ -117,6 +117,18 @@ test_cases:
     7CE222C300006B20000
     7CE2300000000AAAAAA
 - expected_values:
+    EV9_ODO_MI: 11398
+  response: "7CE 10 18 62 B0 02 DC 00 00 \n7CE 21 00 FF B3 00 00 00 00 \n7CE 22 2C
+    86 00 01 B5 00 00 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV9_ODO_MI: 11398
+  response: "7CE 10 18 62 B0 02 DC 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 2C
+    86 00 00 B9 00 00 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
+    EV9_ODO_MI: 11398
+  response: "7CE 10 18 62 B0 02 DC 00 00 \n7CE 21 00 FF B6 00 00 00 00 \n7CE 22 2C
+    86 00 0E B8 00 00 \n7CE 23 00 00 00 00 AA AA AA "
+- expected_values:
     EV9_ODO_KM: null
     EV9_ODO_MI: null
   response: |-
