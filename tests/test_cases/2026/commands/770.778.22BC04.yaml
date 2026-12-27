@@ -25,6 +25,16 @@ test_cases:
     EV9_BELT_RM: 0
     EV9_BELT_RR: 1
     EV9_GEAR_R_2: 0
+    EV9_LOCK_FL: 0
+    EV9_LOCK_FR: 0
+  response: |-
+    778100B62BC04BDFEBF
+    7782178005E0200AAAA
+- expected_values:
+    EV9_BELT_RL: 0
+    EV9_BELT_RM: 0
+    EV9_BELT_RR: 1
+    EV9_GEAR_R_2: 0
     EV9_LOCK_FL: 1
     EV9_LOCK_FR: 0
   response: |-
