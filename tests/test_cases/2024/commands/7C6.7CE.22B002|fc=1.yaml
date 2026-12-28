@@ -117,6 +117,14 @@ test_cases:
     7CE222C300006B20000
     7CE2300000000AAAAAA
 - expected_values:
+    EV9_ODO_MI: 11622
+  response: |-
+    22B0025
+    7CE101862B002DC0000
+    7CE2100FFB500000000
+    7CE222D660002B70000
+    7CE2300000000AAAAAA
+- expected_values:
     EV9_ODO_MI: 11458
   response: |-
     22B0025
